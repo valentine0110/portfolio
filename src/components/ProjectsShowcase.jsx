@@ -82,6 +82,41 @@ export const projectsData = [
     github: 'https://github.com/valentine0110',
     demo: '#home',
   },
+
+{
+  id: 'messaging-app',
+  number: '05',
+  category: 'Web App',
+  type: 'Messaging App',
+  title: 'DuoChat',
+  shortDesc:
+    'A lightweight 1-on-1 messaging web app built with React, TypeScript, Tailwind CSS, and Supabase. Supports user authentication, real-time messaging, and private file storage, with PWA support.',
+
+  architecture:
+    'Built using React 18, TypeScript, Tailwind CSS, and Vite. Supabase handles authentication, PostgreSQL database, real-time communication, private storage, and Edge Functions. Configured for deployment on Cloudflare Pages.',
+
+  features: [
+    '1-on-1 real-time messaging',
+    'User authentication',
+    'Supabase database integration',
+    'Private file storage',
+    'Responsive user interface',
+    'Progressive Web App (PWA) support',
+  ],
+
+  tags: [
+    'React',
+    'TypeScript',
+    'Tailwind CSS',
+    'Vite',
+    'Supabase',
+    'PostgreSQL',
+    'PWA',
+  ],
+
+  github: 'https://github.com/valentine0110/DuoChat',
+  demo: '#home',
+};
 ];
 
 export default function ProjectsShowcase() {
